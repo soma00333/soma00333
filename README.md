@@ -1,6 +1,6 @@
 Hello and welcome! I’m Soma, a Senior Engineer at OpenAI.
 
-- Role: Software Engineer with 8+ years of experience in reliability engineering
+- Role: Software Engineer with 9+ years of experience in reliability engineering
 - Expertise: Observability, monitoring, incident response, and performance optimization for distributed systems
 - Skills:
   - Programming Languages: Go, Rust, Python
