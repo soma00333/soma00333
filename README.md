@@ -6,7 +6,7 @@ Hello and welcome! I’m Soma, a Senior Engineer at OpenAI.
   - Programming Languages: Go, Rust, Python
   - Databases: PostgreSQL, MongoDB, Redis
   - Observability: Prometheus, Grafana, ELK, OpenTelemetry
-  - Infrastructure: Kubernetes, Terraform, Kafka, Temporal
+  - Infrastructure: Kubernetes, Kafka, Envoy, Temporal
 - [Website](https://soma00333.github.io/profile/)
 
 <h2 align="left">Contacts</h2>
